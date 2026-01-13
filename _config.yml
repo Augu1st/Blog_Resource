@@ -5,15 +5,15 @@
 # Site
 title: "Augu1st Blog"
 subtitle: "分享技术与生活"
-description: "个人博客，分享学习笔记、编程心得、开发经验等"
-keywords: "学习，技术，开发"
+description:  谁终将声震人间，必长久深自缄默<br>谁终将点燃闪电，必长久如云漂泊
+keywords: "学习，技术，开发，生活"
 author: Augu1st
 language: zh-CN
 timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: http://Augu1st.github.io
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -67,7 +67,12 @@ index_generator:
 # Category & Tag
 default_category: uncategorized
 category_map:
+  计算机图形学: CG
+  计算机图形学/光栅化 : Rasterization
+  光栅化: Rasterization
 tag_map:
+  计算机图形学: CG
+  光栅化: Rasterization
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
@@ -90,6 +95,7 @@ pagination_dir: page
 # Include / Exclude file(s)
 ## include:/exclude: options only apply to the 'source/' folder
 include:
+  
 exclude:
 ignore:
 
@@ -102,5 +108,5 @@ theme: butterfly
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: git@github.com:Augu1st/myblog-hexo-blog.git
+  repo: git@github.com:Augu1st/Augu1st.github.io.git
   branch: main
